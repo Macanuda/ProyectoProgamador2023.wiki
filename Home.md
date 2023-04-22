@@ -1,1 +1,1 @@
-Welcome to the ProyectoProgamador2023 wiki!
+Welcome to the ProyectoProgramador2023 wiki!
