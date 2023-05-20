@@ -6,7 +6,7 @@
 * Realicé las configuraciones iniciales en Django: creación del proyecto en la carpeta Backend, creación de la aplicación AppMascotas, configuración de la Base de Datos MySQL en el settings.py.
 * Pasaje del modelo de la Base de Datos a los modelos Django.
 * Creación del SuperUser para obtener acceso al panel de control en Django.
-* Registro de modelos en admin.py: ()
+* Registro de modelos en admin.py: (comunidad, posteo, grupo, avatar, paseador)
 
 ***
 
