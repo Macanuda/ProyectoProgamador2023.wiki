@@ -12,14 +12,22 @@
 
 ### Meier, Iván Didier
 
+*
+
 ***
 
 ### Sánchez, Sebastian
+
+*
 
 ***
 
 ### Alvarado, Gonzalo Ezequiel
 
+*
+
 ***
 
 ### Ibarra, Matías Raúl
+
+*
