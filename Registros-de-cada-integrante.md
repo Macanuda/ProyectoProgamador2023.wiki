@@ -1,4 +1,4 @@
-### Ian Camilo Vázquez
+### Vázquez, Ian Camilo
 
 * Modularización del proyecto en Angular.
 * Routing en la página de inicio y de los módulos cuidados, veterinarias , mascotas , comunidad y usuarios.
@@ -9,3 +9,17 @@
 * Registro de modelos en admin.py: ()
 
 ***
+
+### Meier, Iván Didier
+
+***
+
+### Sánchez, Sebastian
+
+***
+
+### Alvarado, Gonzalo Ezequiel
+
+***
+
+### Ibarra, Matías Raúl
