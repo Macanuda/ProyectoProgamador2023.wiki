@@ -12,7 +12,9 @@
 
 ### Meier, Iván Didier
 
-*
+* Diagramas casos de uso 
+* Modelo entidad-relacion 
+* Registro de modelos en admin.py: (peluquería-canina, veterinaria, dueño mascota, factura, producto, reserva, registro-mascota, mascota)
 
 ***
 
