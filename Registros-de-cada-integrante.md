@@ -19,18 +19,3 @@
 
 ***
 
-### Sánchez, Sebastian
-
-*
-
-***
-
-### Alvarado, Gonzalo Ezequiel
-
-*
-
-***
-
-### Ibarra, Matías Raúl
-
-*
