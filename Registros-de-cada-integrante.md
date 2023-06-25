@@ -10,7 +10,6 @@
 * Usuarios personalizados usando AbstractUser.
 * Serializadores para los usuarios, el registro y el token.
 * Vistas del login, signup, logout.
-* Vistas para ver y actualizar el perfil.
 * Vistas para ver y obtener productos.
 * Vista para obtener el token de autentificación.
 * Vista de mercadopago.
@@ -23,6 +22,7 @@
 * Diagramas casos de uso 
 * Modelo entidad-relacion 
 * Registro de modelos en admin.py: (peluquería-canina, veterinaria, dueño mascota, factura, producto, reserva, registro-mascota, mascota)
+* Vistas para ver y actualizar el perfil
 * Actualizacion de documentacion IEEE830
 
 ***
