@@ -7,6 +7,14 @@
 * Pasaje del modelo de la Base de Datos a los modelos Django.
 * Creación del SuperUser para obtener acceso al panel de control en Django.
 * Registro de modelos en admin.py: (comunidad, posteo, grupo, avatar, paseador)
+* Usuarios personalizados usando AbstractUser.
+* Serializadores para los usuarios, el registro y el token.
+* Vistas del login, signup, logout.
+* Vistas para ver y actualizar el perfil.
+* Vistas para ver y obtener productos.
+* Vista para obtener el token de autentificación.
+* Vista de mercadopago.
+* Urls para signup, login, logout, usuarios, productos y mercadopago. 
 
 ***
 
