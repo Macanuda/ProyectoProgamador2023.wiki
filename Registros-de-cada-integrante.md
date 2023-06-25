@@ -23,7 +23,7 @@
 * Modelo entidad-relacion 
 * Registro de modelos en admin.py: (peluquería-canina, veterinaria, dueño mascota, factura, producto, reserva, registro-mascota, mascota)
 * Vistas para ver y actualizar el perfil
-* Actualizacion de documentacion IEEE830
+* Actualización de documentación IEEE830
 
 ***
 
