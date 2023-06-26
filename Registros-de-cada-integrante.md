@@ -27,3 +27,14 @@
 
 ***
 
+### Alvarado, Gonzalo Ezequiel
+
+* Migración de estructura básica del proyecto original a framework Angular.
+* Creación de módulo "Layout", integrado por los componentes que conforman la estructura bese de la aplicación.
+* Creación de módulo "Pages", que incluye los contenidos dinámicos de la aplicación.
+* Incorporación de formularios reactivos de Registro y Login para la autenticación de los usuarios con sus respectivas validaciones
+* Diseño de formularios conformados por input types acordes al dato que se va a ingresar, los cuáles informan al usuario mediante mensajes personalizados y respetando los colores semánticos.
+* Creación de servicios e inyección en los diferentes componentes de la aplicación para realizar el consumo de APIs.
+
+***
+
