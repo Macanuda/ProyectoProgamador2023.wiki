@@ -1,18 +1,29 @@
+# Sprint Planning - Sprint 4:
 
-Frontend:
+Fecha de inicio: 05/06/2023
+Fecha de fin: 18/06/2023
+
+## Daily 05/06:
+
+Durante la reunión diaria del 05/06, se revisó el avance del Sprint 3 y se verificó si se cumplieron los objetivos y tareas establecidos. Se definieron los requerimientos incrementales finales para completar el producto.
+
+## Daily 10/06:
+
+En la reunión diaria del 10/06, se establecieron las siguientes funcionalidades
+### Frontend:
 
 Se discutió la necesidad de implementar un tablero de control para los usuarios, el cual debe mostrar un catálogo de al menos 3 productos o servicios o suscripciones. Se acordó la funcionalidad de seleccionar productos para comprar.
 Se mencionó la integración de una API de pagos, como Mercado Pago o una alternativa similar, para simular los pagos realizados durante el proceso de compra.
-Backend:
+### Backend:
 
 Se estableció la tarea de implementar un tablero de control para el administrador, el cual debe contar con un CRUD básico funcional para productos y clientes.
 Se destacó la importancia de actualizar la documentación IEEE830, el tablero Kanban del proyecto y la Wiki con los avances realizados durante el sprint.
 Se acordó actualizar todo el proyecto en GitHub como respaldo y para facilitar la colaboración y revisión del código.
-General:
+### General:
 
 Se mencionó la necesidad de realizar una demo final en video, para agilizar la visualización del proyecto con el grupo completo para la presentación del producto final con todas las funcionalidades incorporadas hasta el momento del cierre del sprint.
 
-Review del Sprint 4 - 18/06/2023:
+## Review del Sprint 4 - 18/06/2023:
 
 Durante la revisión del Sprint 4, llevada a cabo el 18/06, se presentó la demo final del producto con todas las funcionalidades incorporadas hasta el momento del cierre del sprint. El equipo participó en la presentación, describiendo el trabajo realizado y resaltando los logros alcanzados.
 
