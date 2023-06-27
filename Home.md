@@ -1,3 +1,3 @@
-# Bienvenidos a nuestra wiki!
+# **¡Bienvenidos a nuestra Wiki!**
 
-Aquí encontrarán información de interés sobre nuestra app.
+> Aquí encontrarás el registro de las actividades que realizamos para desarrollar nuestra app.
