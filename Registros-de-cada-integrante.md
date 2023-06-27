@@ -13,7 +13,7 @@
 * Vistas para ver y obtener productos.
 * Vista para obtener el token de autentificación.
 * Vista de mercadopago.
-* Urls para signup, login, logout, usuarios, productos y mercadopago. 
+* Endpoints de signup, login, logout, usuarios, productos y mercadopago. 
 
 ***
 
