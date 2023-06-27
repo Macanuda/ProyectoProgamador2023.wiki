@@ -18,14 +18,14 @@ Se reflexionó de manera grupal, sobre los alcances de este sistema de informaci
 
 # **Retrospective 08/05**
 * Qué salió bien:
->> Establecimos pautas generales de trabajo de manera ágil y nos acoplamos a ellas de manera efectiva.
+>>El intercambio de ideas fue productivo y terminamos las consignas de la actividad en el plazo pautado.
 
->> Pudimos sobreponernos a la deserción de colaboradores dentro del equipo y continuar con el proyecto.
+>> Logramos armar un grupo colaborativo y responsable, aún teniendo en cuenta los distintos cambios en su conformación.
 
 * Qué podemos mejorar:
->> Mayor proactividad de los miembros del equipo para avanzar de manera más fluida hacia los objetivos propuestos.
+>> Gestionar con mayor fluidez el proceso del proyecto para alcanzar los objetivos propuestos de una mejor manera.
 
->> Utilizar de manera más efectiva los canales de diálogo para aumentar la comunicación y participación del equipo, y aumentar la claridad a la hora de comunicarnos.
+>> Utilizar de manera más efectiva los canales de diálogo para aumentar la comunicación y participación del equipo.
 
 * Plan de acción:
->> Apuntar a establecer una relación mas estrecha entre los miembros del equipo para crear un ritmo de trabajo compartido aunque existan otras tareas diarias personales.
+>> Consolidar el grupo de trabajo para afrontar las actividades de manera mas eficiente.
