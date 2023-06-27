@@ -38,3 +38,11 @@
 
 ***
 
+### Sánchez Tejeda, Angel Pablo Sebastián
+
+* Migración de paginas html del proyecto original a framework Angular.
+* Creación de los diversos componentes de servicios, veterinarias y productos para la dinamizacion de las diversas paginas en Angular.
+* Creación de servicios e inyección en los diferentes componentes de la aplicación para realizar el consumo de APIs.
+
+***
+
